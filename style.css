@@ -17,3 +17,6 @@ h2 {
 body {
     padding: 20px;
 }
+p {
+    line-height: 2;
+}
