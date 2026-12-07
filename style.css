@@ -23,3 +23,8 @@ p {
 h1 {
     font-size: 32px;
 }
+h2 {
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 10px;
+}
